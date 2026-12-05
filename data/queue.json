@@ -3682,7 +3682,7 @@
     "id": "b0512_01_test",
     "created_at": "2026-12-05T23:36:08",
     "scheduled_time": "2026-12-05T23:31:08",
-    "status": "scheduled",
+    "status": "published",
     "trial": true,
     "media_type": "REELS",
     "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/1_xmas_tutorial_market_snow.mp4",
@@ -3690,6 +3690,10 @@
     "_hook": "xmas market snow",
     "_group": "xmas",
     "_batch": "batch_05-12",
-    "attempts": 0
+    "attempts": 1,
+    "container_id": "17906097474677000",
+    "media_id": "18002155769825393",
+    "permalink": "https://www.instagram.com/reel/DglaGEsNGh3/",
+    "error": null
   }
 ]
