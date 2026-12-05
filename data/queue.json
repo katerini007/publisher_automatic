@@ -3677,5 +3677,19 @@
     "_slot": "morning",
     "attempts": 0,
     "error": "skipped: 479min past window (> 180)"
+  },
+  {
+    "id": "b0512_01_test",
+    "created_at": "2026-12-05T23:36:08",
+    "scheduled_time": "2026-12-05T23:31:08",
+    "status": "scheduled",
+    "trial": true,
+    "media_type": "REELS",
+    "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/1_xmas_tutorial_market_snow.mp4",
+    "caption": "Christmas text hook in 30 seconds 🎄\n\nPinterest texture → ChatGPT → CapCut overlay. No AI skills needed.\n\nSave this for your holiday reels ✨\n\n#christmasreels #capcuttutorial #chatgpttips #reelsideas #contentcreator",
+    "_hook": "xmas market snow",
+    "_group": "xmas",
+    "_batch": "batch_05-12",
+    "attempts": 0
   }
 ]
