@@ -3896,7 +3896,7 @@
     "id": "b0512_16_kat_branding_V",
     "created_at": "2026-12-06T13:33:13",
     "scheduled_time": "2026-12-07T23:11:00",
-    "status": "scheduled",
+    "status": "published",
     "trial": true,
     "media_type": "REELS",
     "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/kat_branding_V1.mp4",
@@ -3904,7 +3904,11 @@
     "_hook": "kat_branding_V1",
     "_group": "branding",
     "_batch": "batch_05-12",
-    "attempts": 0
+    "attempts": 1,
+    "container_id": "17906343843677000",
+    "media_id": "18123670568056097",
+    "permalink": "https://www.instagram.com/reel/DgqecLBzUnT/",
+    "error": null
   },
   {
     "id": "b0512_17_kat_branding_V",
