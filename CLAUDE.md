@@ -136,6 +136,13 @@ lean on it carelessly.
 
 ## Golden rules (hard constraints)
 
+- **Scheduled cron is NOT reliable (Dec 7 2026).** GitHub fires `*/10` / `*/30` cron only every **5-10 h**, so
+  jobs past `STALE_GRACE_MIN` (180) get marked `missed` (Dec 6: 3 of 5 @theaikat reels missed). FIX on
+  @theaikat: `.github/workflows/timer.yml` ("Slot timer") sleeps until the next `scheduled` job (max 5 h),
+  dispatches `publish.yml` (max_per_run=1, stale_grace 60), then re-arms itself. Start once by hand:
+  `gh workflow run timer.yml`. Cron stays as backup. **Only on PUBLIC repos** (free minutes): on a private repo
+  a sleeping runner burns ~1,000+ Action min/month of the 2,000 free, so private repos (Bastida, Michelle,
+  Epoxy) need an external free trigger instead, or fewer timer runs. Always check after the first slot that it posted.
 - **Max 25 reels/day.** Never exceed. `MAX_PER_RUN=25` is the hard cap in the workflow.
 - **Never clone-burst.** Posting the same *visual* many times in one window = 0 reach (proven, see below).
 - **🔒 IMMUTABLE WINNING FORMAT — DO NOT CHANGE THE SPACING. EVER.** Measured from the 123K batch via Instagram's own `timestamp` field (not our planned `scheduled_time`, which lies): **19 reels posted ~46 seconds apart in ONE ~14-minute burst, 07:24→07:38 UTC = 09:24 Madrid.** Replicate exactly: queue jobs **~1 minute apart, morning burst starting 09:24 Madrid.** This caused ZERO issues and got 123K + 46K.
