@@ -1,0 +1,48 @@
+name: Slot timer
+
+# GitHub's scheduled cron fires only every ~8-9h on this repo, so slots were missed.
+# This run sleeps until the next scheduled job, starts publish.yml, then re-arms itself.
+# Start it once by hand (Actions -> Slot timer -> Run). The cron in publish.yml stays as a backup.
+on:
+  workflow_dispatch:
+
+concurrency:
+  group: slot-timer
+  cancel-in-progress: false
+
+permissions:
+  actions: write
+  contents: read
+
+jobs:
+  wait:
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    env:
+      TZ: Europe/Madrid
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Sleep until the next slot (max 5h)
+        id: wait
+        run: |
+          secs=$(python3 - <<'EOF'
+          import json, datetime as d
+          now = d.datetime.now()
+          future = [d.datetime.fromisoformat(j["scheduled_time"]) for j in json.load(open("data/queue.json"))
+                    if j.get("status") == "scheduled" and d.datetime.fromisoformat(j["scheduled_time"]) > now]
+          nxt = min(future) if future else None
+          wait = int((nxt - now).total_seconds()) + 30 if nxt else 5 * 3600
+          print(min(wait, 5 * 3600))
+          EOF
+          )
+          echo "Sleeping ${secs}s"
+          sleep "$secs"
+
+      - name: Publish whatever is due now
+        run: gh workflow run publish.yml --repo "$GITHUB_REPOSITORY" -f max_per_run=1 -f min_gap_min=0 -f stale_grace_min=60
+
+      - name: Re-arm the timer
+        if: always()
+        run: gh workflow run timer.yml --repo "$GITHUB_REPOSITORY"
