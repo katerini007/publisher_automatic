@@ -3718,7 +3718,7 @@
     "id": "b0512_03_V2_hookB_rev",
     "created_at": "2026-12-06T00:04:50",
     "scheduled_time": "2026-12-08T01:11:00",
-    "status": "scheduled",
+    "status": "published",
     "trial": true,
     "media_type": "REELS",
     "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/V2_hookB_reveal_28s.mp4",
@@ -3726,7 +3726,11 @@
     "_hook": "V2_hookB_reveal_28s",
     "_group": "higgs",
     "_batch": "batch_05-12",
-    "attempts": 0
+    "attempts": 1,
+    "container_id": "17906352183677000",
+    "media_id": "18136354816840036",
+    "permalink": "https://www.instagram.com/reel/DgqsL4bBSvU/",
+    "error": null
   },
   {
     "id": "b0512_04_3_xmas_tutor",
