@@ -3790,7 +3790,7 @@
     "id": "b0512_07_V6_pain_hook",
     "created_at": "2026-12-06T00:04:50",
     "scheduled_time": "2026-12-08T18:00:00",
-    "status": "scheduled",
+    "status": "published",
     "trial": true,
     "media_type": "REELS",
     "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/V6_pain_hook_titles_37s.mp4",
@@ -3798,7 +3798,11 @@
     "_hook": "V6_pain_hook_titles_37s",
     "_group": "higgs",
     "_batch": "batch_05-12",
-    "attempts": 0
+    "attempts": 1,
+    "container_id": "17906439066677000",
+    "media_id": "18403053478200808",
+    "permalink": "https://www.instagram.com/reel/DgsfuHfMO_f/",
+    "error": null
   },
   {
     "id": "b0512_08_kat_S1_2027",
