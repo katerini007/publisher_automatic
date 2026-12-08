@@ -3754,7 +3754,7 @@
     "id": "b0512_05_michelle_les",
     "created_at": "2026-12-06T00:04:50",
     "scheduled_time": "2026-12-08T03:11:00",
-    "status": "scheduled",
+    "status": "published",
     "trial": false,
     "media_type": "REELS",
     "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/michelle_less_editing.mp4",
@@ -3762,7 +3762,11 @@
     "_hook": "michelle_less_editing",
     "_group": "start",
     "_batch": "batch_05-12",
-    "attempts": 0
+    "attempts": 1,
+    "container_id": "17906361186677000",
+    "media_id": "18121300310012705",
+    "permalink": "https://www.instagram.com/reel/Dgq53yhgwNo/",
+    "error": null
   },
   {
     "id": "b0512_06_kat_V3",
