@@ -3844,7 +3844,7 @@
     "id": "b0512_10_V3_kevin_col",
     "created_at": "2026-12-06T00:04:50",
     "scheduled_time": "2026-12-10T18:00:00",
-    "status": "scheduled",
+    "status": "published",
     "trial": true,
     "media_type": "REELS",
     "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/V3_kevin_coldopen_56s.mp4",
@@ -3852,7 +3852,11 @@
     "_hook": "V3_kevin_coldopen_56s",
     "_group": "higgs",
     "_batch": "batch_05-12",
-    "attempts": 0
+    "attempts": 1,
+    "container_id": "17906715129677000",
+    "media_id": "18156442081470368",
+    "permalink": "https://www.instagram.com/reel/DgxpRraRg-_/",
+    "error": null
   },
   {
     "id": "b0512_11_2_xmas_tutor",
