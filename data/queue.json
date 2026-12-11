@@ -3862,7 +3862,7 @@
     "id": "b0512_11_2_xmas_tutor",
     "created_at": "2026-12-06T00:04:50",
     "scheduled_time": "2026-12-11T15:00:00",
-    "status": "scheduled",
+    "status": "published",
     "trial": true,
     "media_type": "REELS",
     "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/2_xmas_tutorial_versionB.mp4",
@@ -3870,7 +3870,11 @@
     "_hook": "2_xmas_tutorial_versionB",
     "_group": "xmas",
     "_batch": "batch_05-12",
-    "attempts": 0
+    "attempts": 1,
+    "container_id": "17906823504677000",
+    "media_id": "17930241492202770",
+    "permalink": "https://www.instagram.com/reel/Dgz5cHDBelJ/",
+    "error": null
   },
   {
     "id": "b0512_12_kat_V4",
