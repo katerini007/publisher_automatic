@@ -3898,7 +3898,7 @@
     "id": "b0512_13_kat_V5",
     "created_at": "2026-12-06T00:04:50",
     "scheduled_time": "2026-12-12T15:00:00",
-    "status": "scheduled",
+    "status": "published",
     "trial": true,
     "media_type": "REELS",
     "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/kat_V5.mp4",
@@ -3906,7 +3906,11 @@
     "_hook": "kat_V5",
     "_group": "start",
     "_batch": "batch_05-12",
-    "attempts": 0
+    "attempts": 1,
+    "container_id": "17906974755677000",
+    "media_id": "17890035126561203",
+    "permalink": "https://www.instagram.com/reel/Dg2eMDuxPVJ/",
+    "error": null
   },
   {
     "id": "b0512_14_V4_story_raw",
