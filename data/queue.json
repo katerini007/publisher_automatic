@@ -3916,7 +3916,7 @@
     "id": "b0512_14_V4_story_raw",
     "created_at": "2026-12-06T00:04:50",
     "scheduled_time": "2026-12-12T18:00:00",
-    "status": "scheduled",
+    "status": "published",
     "trial": true,
     "media_type": "REELS",
     "video_url": "https://raw.githubusercontent.com/katerini007/publisher_automatic/main/videos/batch_05-12/V4_story_raw_87s.mp4",
@@ -3924,7 +3924,11 @@
     "_hook": "V4_story_raw_87s",
     "_group": "higgs",
     "_batch": "batch_05-12",
-    "attempts": 0
+    "attempts": 1,
+    "container_id": "17907003636677000",
+    "media_id": "18179875573456775",
+    "permalink": "https://www.instagram.com/reel/Dg2y4Mqv5rW/",
+    "error": null
   },
   {
     "id": "b0512_15_kat_L1_plane",
